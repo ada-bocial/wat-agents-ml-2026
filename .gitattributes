@@ -1,0 +1,7 @@
+# Dane, raporty i zapisy sesji zapisujemy bajt w bajt (bez zamiany LF <-> CRLF).
+# Inaczej po sklonowaniu na Windows sumy SHA-256 nie zgadzałyby się
+# z input_sha256 w raportach ani z data/manifest.json.
+*.csv   -text
+*.eml   -text
+*.json  -text
+*.jsonl -text
